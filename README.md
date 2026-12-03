@@ -1,4 +1,10 @@
-![Pixel Glitch](images/Pixel%20Glitch%20GIF%20by%20blinkies_cafe%20-%20Find%20%26%20Share%20on%20GIPHY.gif)
+<p align="center">
+  <img
+    src="images/Pixel%20Glitch%20GIF%20by%20blinkies_cafe%20-%20Find%20%26%20Share%20on%20GIPHY.gif"
+    width="100%"
+    alt="Pixel Glitch"
+  />
+</p>
 
 ### Hello, This is Lala-chan✨
 AI Engineering Enthusiast | Big Data Undergraduate | Exploring Applied Projects 🚀
