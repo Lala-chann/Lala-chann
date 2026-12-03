@@ -1,3 +1,6 @@
+<img width="4032" height="120" alt="image" src="https://github.com/user-attachments/assets/7159766d-45f3-4560-9981-3c2f327d2459" />
+
+
 ### Hello, This is Lala-chan✨
 AI Engineering Enthusiast | Big Data Undergraduate | Exploring Applied Projects 🚀
 <p align="left"> 
