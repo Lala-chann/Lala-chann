@@ -16,7 +16,6 @@ AI Engineering Enthusiast | Big Data Undergraduate | Exploring Applied Projects 
 - 💻 I voluntered at the Drone Security Lab in the AI core and developed a hand gesture-based drone control system.
 - 🛩️ I am working in D2RC lab in AI Spectrum Analysis.
 - 💼 You can visit my [LinkedIn](https://www.linkedin.com/in/lala-mammadova-947a9b25a) for more info about my career process
-- 📷 You can follow me on [Instagram](https://www.instagram.com/lalashii__?igsh=YmJuOTN3amc3eWZk&utm_source=qr)
 
 
 
